@@ -4,19 +4,19 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/build.yaml':
-        - 'actions/checkout@v7.0.0'
+        - 'actions/checkout@v7.0.1'
         - 'actions/download-artifact@v8.0.1'
         - 'actions/setup-java@v5.4.0'
         - 'actions/upload-artifact@v7.0.1'
         - 'mlugg/setup-zig@v2.2.1'
         - 'reactivecircus/android-emulator-runner@v2.37.0'
     '.github/workflows/gradle-wrapper.yaml':
-        - 'actions/checkout@v7.0.0'
+        - 'actions/checkout@v7.0.1'
         - 'gradle/actions@v6.2.0'
 dependencies:
-    'actions/checkout@v7.0.0':
-        ref: 'v7.0.0'
-        commit: 'sha1-9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0'
+    'actions/checkout@v7.0.1':
+        ref: 'v7.0.1'
+        commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
     'actions/download-artifact@v8.0.1':
